@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FOCALE CONTACT PAGE</title>
+    <!-- Remix Icon CDN -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/remixicon/4.6.0/remixicon.css" integrity="sha512-kJlvECunwXftkPwyvHbclArO8wszgBGisiLeuDFwNM8ws+wKIw0sv1os3ClWZOcrEB2eRXULYUsm8OVRGJKwGA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+    <!-- AOS CDN -->
+    <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+
+    <!-- CSS FILE -->
+    <link rel="stylesheet" href="./css/output.css">
+</head>
+<body class="bg-lightBlack text-lightWhite font-primary overflow-x-hidden">
+    
+    <!-- NAVBAR -->
+    <header>
+        <nav class="bg-black py-1">
+            <div class="container">
+                <div id="nav-bar" class="flex items-center justify-between">
+                    <div id="nav-logo">
+                        <a href="./index.html"><img class="h-14 w-auto md:h-[89px]" src="./assets/images/home/focale-logo.png" alt="focale-logo"></a>
+                    </div>
+                    <div id="nav-items" class="hidden lg:flex gap-8">
+                        <a class="text-white font-bold uppercase leading-[1.7] tracking-[0.02em] transition duration-150 ease-linear hover:text-red-400" href="./index.html">home</a>
+                        <a class="text-white font-bold uppercase leading-[1.7] tracking-[0.02em] transition duration-150 ease-linear hover:text-red-400" href="./about.html">about</a>
+                        <a class="text-white font-bold uppercase leading-[1.7] tracking-[0.02em]  transition duration-150 ease-linear hover:text-red-400" href="./services.html">services</a>
+                        <a class="text-white font-bold uppercase leading-[1.7] tracking-[0.02em] transition duration-150 ease-linear hover:text-red-400" href="./portfolio.html">portfolio</a>
+                        <a class="text-white font-bold uppercase leading-[1.7] tracking-[0.02em] transition duration-150 ease-linear hover:text-red-400" href="./blog.html">blog</a>
+                        <a class="text-darkRed font-bold uppercase leading-[1.7] tracking-[0.02em] " href=".#">contact</a>
+                    </div>
+                    <div id="hamburger" class="lg:hidden">
+                        <button class="text-white text-2xl" onclick="menu()"><i class="ri-menu-line"></i></button>
+                    </div>
+                </div>
+            </div>
+            <div id="nav-dialog" class="fixed z-40 hidden inset-0 bg-lightBlack">
+                <div class="container">
+                    <div class="flex justify-end py-3">
+                        <button class="text-2xl text-white lg:hidden"  onclick="menu()"><i class="ri-close-large-line"></i></button>
+                    </div>
+                    <div id="nav-items" class="flex flex-col gap-8 pt-5">
+                        <a class="text-white font-bold uppercase leading-[1.7] tracking-[0.02em]" href="./index.html">home</a>
+                        <a class="text-white font-bold uppercase leading-[1.7] tracking-[0.02em]" href="./about.html">about</a>
+                        <a class="text-white font-bold uppercase leading-[1.7] tracking-[0.02em]" href="./services.html">services</a>
+                        <a class="text-white font-bold uppercase leading-[1.7] tracking-[0.02em]" href="./portfolio.html">portfolio</a>
+                        <a class="text-white font-bold uppercase leading-[1.7] tracking-[0.02em]" href="./blog.html">blog</a>
+                        <a class="text-white font-bold uppercase leading-[1.7] tracking-[0.02em]" href="#">contact</a>
+                    </div>
+                    </div>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <!-- CONTACT -->
+        <section class="common-padding">
+            <div class="container">
+                <div class="flex flex-col lg:flex-row lg:justify-between gap-10">
+                    <div data-aos="fade-right">
+                        <div class="text-center lg:text-start">
+                            <h4>Let’s Connect and Create</h4>
+                            <h2>Contact</h2>
+                        </div>
+                        <div class="flex flex-col gap-6 items-center lg:items-start">
+                            <div class="flex gap-5 items-center">
+                                <img src="./assets/images/contact/phone-icon.png" alt="">
+                                <div>
+                                    <p>Phone</p>
+                                    <p>+1 800 845 00 00</p>
+                                </div>
+                            </div>
+                            <div class="flex gap-5 items-center">
+                                <img src="./assets/images/contact/mail-icon.png" alt="">
+                                <div>
+                                    <p>Email</p>
+                                    <p>hellofocale@gmail.com</p>
+                                </div>
+                            </div>
+                            <div class="flex gap-5 items-center">
+                                <img src="./assets/images/contact/location-icon.png" alt="">
+                                <div>
+                                    <p>Address</p>
+                                    <p>750 St, Office 1138, San Francisco, CA 94108</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="max-w-[830px] w-full mx-auto lg:mx-0" data-aos="fade-left">
+                        <form class="text-center lg:text-start">
+                            <h3 class="text-xslightWhite text-[32px] mb-8">GET IN TOUCH !</h3>
+                            <input class="py-5 border-b border-b-[#A7A7A7] w-full mb-4 focus:outline-none" type="text" placeholder="Name*">
+                            <div class="flex gap-8 mb-4">
+                                <input class="py-5 border-b border-b-[#A7A7A7] w-full flex-1 focus:outline-none" type="email" placeholder="Email*">
+                                <input class="py-5 border-b border-b-[#A7A7A7] w-full flex-1 focus:outline-none" type="number" placeholder="Phone*">
+                            </div>
+                            <input class="py-5 border-b border-b-[#A7A7A7] w-full mb-5 focus:outline-none" type="text" placeholder="Subject*">
+                            <textarea class="py-5 border-b border-b-[#A7A7A7] w-full mb-8 focus:outline-none" placeholder="How can I Help You?"></textarea>
+                            <!-- Button -->
+                            <div class="inline-flex items-center justify-center group cursor-pointer">
+                                <div class="w-[56px] h-[56px] sm:w-[64px] sm:h-[64px] md:w-[72px] md:h-[72px] lg:w-[80px] lg:h-[80px] bg-darkRed rounded-full  group-hover:translate-x-[120px] transition duration-1000" ></div>
+                                <span class="font-extrabold z-10 text-white -translate-x-[30px] group-hover:-translate-x-[50px] transition duration-1000">GET IN TOUCH</span>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- MAP -->
+        <section class="bg-[url('../assets/images/contact/c-map.png')] h-[825px] bg-cover bg-center bg-no-repeat" data-aos="zoom-in"></section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-black">
+        <div class="border-b border-b-gray-600 common-padding">
+            <div class="container">
+                <div class="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-4  place-items-center gap-y-10">
+                    <div class="lg:self-start"><a href="#"><img src="./assets/images/home/focale-logo.png" alt=""></a></div>
+                    <div class="flex flex-col gap-4 text-center lg:text-start">
+                        <p class="text-white text-2xl font-bold mb-4">Get in touch</p>
+                        <a class="transition duration-300 ease-linear hover:text-darkRed" href="#">Hello@FOCALÉ.com</a>
+                        <a class="transition duration-300 ease-linear hover:text-darkRed" href="#">+1 234-567-8910</a>
+                    </div>
+                    <div class="flex flex-col gap-4 text-center lg:text-start">
+                        <p class="text-white text-2xl font-bold mb-4">Locations</p>
+                        <a class="transition duration-300 ease-linear hover:text-darkRed" href="#">San Francisco — California</a>
+                        <a class="transition duration-300 ease-linear hover:text-darkRed" href="#">Palo Alto — Santa Clara</a>
+                    </div>
+                    <div class="flex gap-2 sm:gap-6 text-3xl lg:self-start">
+                        <a class="w-[40px] h-[40px] sm:w-[60px] sm:h-[60px] rounded-full bg-lightBlack text-white text-[18px] sm:text-2xl flex items-center justify-center transition-all duration-200 ease-linear hover:bg-darkRed" href="#"><i class="ri-instagram-line"></i></a>
+                        <a class="w-[40px] h-[40px] sm:w-[60px] sm:h-[60px] rounded-full bg-lightBlack text-white text-[18px] sm:text-2xl flex items-center justify-center transition-all duration-200 ease-linear hover:bg-darkRed" href="#"><i class="ri-twitter-x-line"></i></a>
+                        <a class="w-[40px] h-[40px] sm:w-[60px] sm:h-[60px] rounded-full bg-lightBlack text-white text-[18px] sm:text-2xl flex items-center justify-center transition-all duration-200 ease-linear hover:bg-darkRed" href="#"><i class="ri-youtube-line"></i></a>
+                        <a class="w-[40px] h-[40px] sm:w-[60px] sm:h-[60px] rounded-full bg-lightBlack text-white text-[18px] sm:text-2xl flex items-center justify-center transition-all duration-200 ease-linear hover:bg-darkRed" href="#"><i class="ri-tiktok-line"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="container py-5 ">
+            <div class="text-center">
+                <p>© 2026 <a class="transition duration-300 ease-linear hover:text-darkRed" href="#">FOCALÉ</a>. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- AOS JS CDN -->
+    <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+    <!-- AOS JS FILE -->
+    <script src="./js/aos.js"></script>
+    <!-- MAIN JS FILE -->
+    <script src="./js/main.js"></script>
+</body>
+</html>

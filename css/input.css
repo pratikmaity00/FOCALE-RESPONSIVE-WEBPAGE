@@ -1,0 +1,107 @@
+/* Import Tailwind CSS */
+@import "tailwindcss";
+
+/* Syne Font */
+@import url('https://fonts.googleapis.com/css2?family=Syne:wght@400..800&display=swap');
+
+/* Urbanist Font */
+@import url('https://fonts.googleapis.com/css2?family=Urbanist:ital,wght@0,100..900;1,100..900&display=swap');
+
+
+/* MY CUSTOM CLASSES */
+@theme {
+    --color-lightBlack: #1E1E1E;
+    --color-darkRed: #8A0707;
+    --color-lightWhite: rgba(255, 255, 255, 0.8);
+    --color-xslightWhite: rgba(255, 255, 255, 0.5);
+    --color-xslightBlack: #282828;
+
+    --font-primary:  "Syne", sans-serif;
+    --font-secondary:  "Urbanist", sans-serif;
+}
+
+@utility container {
+    max-width: 1680px;
+    margin: auto;
+    padding-inline: 16px;
+    /* background-color: #fff; */
+}
+
+@utility common-padding {
+  padding-block: 95px;
+}
+
+@layer base {
+  p {
+    font-family: var(--font-secondary);
+    font-size: clamp(0.2rem,3vw,1.125rem);
+    letter-spacing: 0.9px;
+    line-height: 1.5;
+    color: var(--color-lightWhite);
+  }
+  h1,h2,h3,h4 {
+    line-height: 1;
+  }
+  h1{
+    font-size: 30px;
+  }
+  h2 {
+    font-size: clamp(1.2rem,7vw,2.5rem);
+    letter-spacing: 4px;
+    font-weight: 800;
+    text-transform: uppercase;
+    margin-bottom: 50px;
+    color: white;
+  }
+  h4{
+    font-size: clamp(0.2rem,3vw,1.125rem);
+    letter-spacing: 1.8px;
+    font-weight: 600;
+    text-transform: uppercase;
+    color: var(--color-lightWhite);
+    margin-bottom: 20px;
+  }
+  h3 {
+    font-size: 20px;
+    line-height: 1.4;
+    letter-spacing: 1px;
+    color: white;
+    font-weight: 700;
+  }
+  span {
+    font-family: var(--font-secondary);
+  }
+}
+
+@keyframes spin-slow {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* @utility spin-slow {
+  animation: spin-slow 40s linear infinite;
+} */
+
+@utility spin-parallax {
+  animation: spin-slow 40s cubic-bezier(.4,0,.2,1) infinite;
+}
+
+@utility spin-pause-hover {
+  &:hover {
+    animation-play-state: paused;
+  }
+}
+
+@utility card-des {
+  /* background: linear-gradient(to top, #FFFFFF, #999999); */
+  background-color: #282828;
+  border: 1px solid var(--color-xslightWhite);
+  border-radius: 16px;
+  box-shadow: inset 0 4px 20px rgba(255,255,255,0.2);
+}
+
+

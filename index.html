@@ -1,0 +1,479 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FOCALE HOME PAGE</title>
+    <!-- Remix Icon CDN -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/remixicon/4.6.0/remixicon.css" integrity="sha512-kJlvECunwXftkPwyvHbclArO8wszgBGisiLeuDFwNM8ws+wKIw0sv1os3ClWZOcrEB2eRXULYUsm8OVRGJKwGA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+    <!-- AOS CDN -->
+    <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+    <!-- CSS FILE -->
+    <link rel="stylesheet" href="./css/output.css">
+</head>
+<body class="bg-lightBlack text-lightWhite font-primary overflow-x-hidden">
+    <!-- NAVBAR -->
+    <header>
+        <nav class="bg-black py-1">
+            <div class="container">
+                <div id="nav-bar" class="flex items-center justify-between">
+                    <div id="nav-logo">
+                        <a href="./index.html"><img class="h-14 w-auto md:h-[89px]" src="./assets/images/home/focale-logo.png" alt="focale-logo"></a>
+                    </div>
+                    <div id="nav-items" class="hidden lg:flex gap-8">
+                        <a class="text-darkRed font-bold uppercase leading-[1.7] tracking-[0.02em] " href="#">home</a>
+                        <a class="text-white font-bold uppercase leading-[1.7] tracking-[0.02em] transition duration-150 ease-linear hover:text-red-400" href="./about.html">about</a>
+                        <a class="text-white font-bold uppercase leading-[1.7] tracking-[0.02em]  transition duration-150 ease-linear hover:text-red-400" href="./services.html">services</a>
+                        <a class="text-white font-bold uppercase leading-[1.7] tracking-[0.02em] transition duration-150 ease-linear hover:text-red-400" href="./portfolio.html">portfolio</a>
+                        <a class="text-white font-bold uppercase leading-[1.7] tracking-[0.02em] transition duration-150 ease-linear hover:text-red-400" href="./blog.html">blog</a>
+                        <a class="text-white font-bold uppercase leading-[1.7] tracking-[0.02em] transition duration-150 ease-linear hover:text-red-400" href="./contact.html">contact</a>
+                    </div>
+                    <div id="hamburger" class="lg:hidden">
+                        <button class="text-white text-2xl" onclick="menu()"><i class="ri-menu-line"></i></button>
+                    </div>
+                </div>
+            </div>
+            <div id="nav-dialog" class="fixed z-40 hidden inset-0 bg-lightBlack">
+                <div class="container">
+                    <div class="flex justify-end py-3">
+                        <button class="text-2xl text-white lg:hidden"  onclick="menu()"><i class="ri-close-large-line"></i></button>
+                    </div>
+                    <div id="nav-items" class="flex flex-col gap-8 pt-5">
+                        <a class="text-white font-bold uppercase leading-[1.7] tracking-[0.02em]" href="#">home</a>
+                        <a class="text-white font-bold uppercase leading-[1.7] tracking-[0.02em]" href="./about.html">about</a>
+                        <a class="text-white font-bold uppercase leading-[1.7] tracking-[0.02em]" href="./services.html">services</a>
+                        <a class="text-white font-bold uppercase leading-[1.7] tracking-[0.02em]" href="./portfolio.html">portfolio</a>
+                        <a class="text-white font-bold uppercase leading-[1.7] tracking-[0.02em]" href="./blog.html">blog</a>
+                        <a class="text-white font-bold uppercase leading-[1.7] tracking-[0.02em]" href="./contact.html">contact</a>
+                    </div>
+                    </div>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- BODY -->
+    <main>
+        <!-- BANNER -->
+        <section class="bg-[url('../assets/images/home/banner.png')] h-screen bg-cover bg-center bg-no-repeat overflow-hidden">
+            <div class="container">
+                <div class="max-w-7xl mx-auto text-center pt-20 md:pt-8">
+                    <h1 class="uppercase text-white sm:text-[80px] font-extrabold mb-8">Every frame tells a <span class="text-darkRed">story</span></h1>
+                    <p class="font-medium sm:text-[24px] capitalize  leading-none tracking-[0.004em] mb-14">Life’s most beautiful moments through our lens.</p>
+                </div>
+                
+                <!-- Button -->
+                <div class="flex items-center justify-center group  z-20 absolute top-[98%] left-[50%] translate-[-50%] cursor-pointer">
+                    <div class="w-[56px] h-[56px] sm:w-[64px] sm:h-[64px] md:w-[72px] md:h-[72px lg:w-[80px] lg:h-[80px] bg-darkRed rounded-full translate-x-[28px] sm:translate-x-[32px] md:translate-x-[36px] lg:translate-x-[40px] group-hover:translate-x-[160px] transition duration-1000" ></div>
+                    <span class="font-extrabold z-10 text-white group-hover:-translate-x-[10px] transition duration-1000">DISCOVER MORE</span>
+                </div>
+
+                <div class="relative w-[300px] h-[300px] md:w-[800px] md:h-[800px] mx-auto top-[400px] md:top-[250px] spin-parallax spin-pause-hover">
+                    <div class="absolute inset-0 rotate-[0deg]">
+                        <img class="h-[200px] md:h-[353px] mx-auto -translate-y-[250px]" src="./assets/images/home/r-1.png" alt="">
+                    </div>
+                    <div class="absolute inset-0 rotate-[45deg]">
+                        <img class="h-[200px] md:h-[353px] mx-auto -translate-y-[250px]" src="./assets/images/home/r-2.png" alt="">
+                    </div>
+                    <div class="absolute inset-0 rotate-[90deg]">
+                        <img class="h-[200px] md:h-[353px] mx-auto -translate-y-[250px]" src="./assets/images/home/r-3.png" alt="">
+                    </div>
+                    <div class="absolute inset-0 rotate-[135deg]">
+                        <img class="h-[200px] md:h-[353px] mx-auto -translate-y-[250px]" src="./assets/images/home/r-4.png" alt="">
+                    </div>
+                    <div class="absolute inset-0 rotate-[180deg]">
+                        <img class="h-[200px] md:h-[353px] mx-auto -translate-y-[250px]" src="./assets/images/home/r-5.png" alt="">
+                    </div>
+                    <div class="absolute inset-0 rotate-[225deg]">
+                        <img class="h-[200px] md:h-[353px] mx-auto -translate-y-[250px]" src="./assets/images/home/r-6.png" alt="">
+                    </div>
+                    <div class="absolute inset-0 rotate-[270deg]">
+                        <img class="h-[200px] md:h-[353px] mx-auto -translate-y-[250px]" src="./assets/images/home/r-7.png" alt="">
+                    </div>
+                    <div class="absolute inset-0 rotate-[315deg]">
+                        <img class="h-[200px] md:h-[353px] mx-auto -translate-y-[250px]" src="./assets/images/home/r-8.png" alt="">
+                    </div>
+                </div>  
+            </div>
+        </section>
+
+        <!-- ABOUT -->
+        <section class="bg-gradient-to-b from-black via-black/80 to-transparent pt-[145px] pb-[100px]">
+            <div class="container lg:px-6">
+                <div class="flex flex-col items-center lg:flex-row gap-12">
+                    <div id="item-1" class="max-w-[920px] w-full h-full text-center lg:text-start" data-aos="flip-up">
+                        <h4>About Us</h4>
+                        <h2>Behind the lens</h2>
+                        <p class="mb-8">We believe every image has a soul. Through light, emotion, and timing, we frame stories that speak without words. Photography is not just craft — it’s connection. Moments pass, but memories we create last forever.</p>
+                        <p class="mb-12">Fusce suere quis sem quis efficitur. Etiam ac cursus lacus a retium arus crase eratodio congue a nulla quis iaculis laoreet risus. Orci varius natoque penatis magnis miss the duru parturient montes, nascetur ridiculus in the fermen.</p>
+                        <!-- Button -->
+                        <div class="inline-flex items-center justify-center group cursor-pointer ">
+                            <div class="w-[56px] h-[56px] sm:w-[64px] sm:h-[64px] md:w-[72px] md:h-[72px] lg:w-[80px] lg:h-[80px] bg-darkRed rounded-full  group-hover:translate-x-[160px] transition duration-1000" ></div>
+                            <span class="font-extrabold z-10 text-white -translate-x-[30px] group-hover:-translate-x-[50px] transition duration-1000">Hello@FOCALÉ.com</span>
+                        </div>
+                    </div>
+                    <div id="item-2"  class="w-full max-w-[520px] lg:max-w-[600px] xl:max-w-[680px] h-auto object-contain mx-auto" data-aos="flip-down">
+                        <img src="./assets/images/home/about-image.png" alt="about-image">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- PORTFOLIO -->
+        <section class="common-padding overflow-hidden">
+            <div class="container">
+                <div class="text-center" data-aos="fade">
+                    <h4>Time stands still in every shot</h4>
+                    <h2>Portfolio</h2>
+                    <!-- Images row -->
+                    <div class="flex flex-col lg:flex-row justify-center items-center mb-10 pt-10">
+                        <div class="group shrink-0 z-10">
+                            <img src="./assets/images/home/p-1.png" class="w-[180px] md:w-[220px] lg:w-[260px] transition duration-500 group-hover:scale-110" alt=""/>
+                        </div>
+
+                        <div class="group shrink-0 lg:-ml-20 lg:mb-20 z-20">
+                                <img src="./assets/images/home/p-2.png" class="w-[180px] md:w-[220px] lg:w-[260px] transition duration-500 group-hover:scale-110" alt=""/>
+                        </div>
+
+                        <div class="group shrink-0 lg:-ml-16 z-30">
+                            <img src="./assets/images/home/p-3.png" class="w-[180px] md:w-[220px] lg:w-[260px]
+                            transition duration-500 group-hover:scale-110" alt=""/>
+                        </div>
+
+                        <div class="group shrink-0 lg:-ml-16 lg:mb-20 z-40">
+                            <img src="./assets/images/home/p-4.png" class="w-[180px] md:w-[220px] lg:w-[260px]
+                            transition duration-500 group-hover:scale-110" alt=""/>
+                        </div>
+
+                        <div class="group shrink-0 lg:-ml-8 z-50">
+                            <img src="./assets/images/home/p-5.png" class="w-[180px] md:w-[220px] lg:w-[260px] transition duration-500 group-hover:scale-110" alt=""/>
+                        </div>
+
+                    </div>
+
+
+                    <!-- Button -->
+                    <div class="inline-flex items-center justify-center group cursor-pointer ">
+                        <div class="w-[56px] h-[56px] sm:w-[64px] sm:h-[64px] md:w-[72px] md:h-[72px] lg:w-[80px] lg:h-[80px] bg-darkRed rounded-full  group-hover:translate-x-[160px] transition duration-1000" ></div>
+                        <span class="font-extrabold z-10 text-white -translate-x-[30px] group-hover:-translate-x-[50px] transition duration-1000">Hello@FOCALÉ.com</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SERVICES -->
+        <section class="common-padding">
+            <div class="container">
+                <div class="flex flex-col lg:flex-row justify-center items-center lg:justify-between lg:items-start lg:gap-3 mb-[60px]">
+                    <div data-aos="fade">
+                        <h4>Capture the Moment</h4>
+                        <h2>Services</h2>
+                    </div>
+                    <p class="max-w-[1010px] w-full  text-center lg:text-start" data-aos="fade">Discover my professional services including photography, videography, retouching, aerials, lighting, and grading — crafted to capture your moments with precision and creativity.</p>
+                </div>
+                <div class="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-4 gap-8">
+                    <div class="pt-[60px] pb-[30px] px-[40px] card-des group" data-aos="fade-up"
+                        <figure class="mb-5"><img class="transition duration-300 ease-in-out group-hover:scale-[1.1]" src="./assets/images/home/camera-icon.png" alt=""></figure>
+                        <h3 class="mb-7 transition duration-300 ease-in-out group-hover:text-darkRed">Photography</h3>
+                        <p class="text-xslightWhite mb-10">We don't just take photos — we capture emotions. With years of experience a creative eye, and a passion for storytelling,,</p>
+                        <span class="text-5xl lg:text-8xl font-semibold  bg-gradient-to-b from-[#8A0707] to-[#A7A7A7] bg-clip-text text-transparent flex justify-end">01</span>
+                    </div>
+                    <div class="pt-[60px] pb-[30px]  px-[40px] card-des group" data-aos="fade-up"
+                        <figure class="mb-5"><img class="transition duration-300 ease-in-out group-hover:scale-[1.1]" src="./assets/images/home/video-icon.png" alt=""></figure>
+                        <h3 class="mb-7 transition duration-300 ease-in-out group-hover:text-darkRed">Videography</h3>
+                        <p class="text-xslightWhite mb-10">We don't just take photos — we capture emotions. With years of experience a creative eye, and a passion for storytelling,,</p>
+                        <span class="text-5xl lg:text-8xl font-semibold bg-gradient-to-b from-[#8A0707] to-[#A7A7A7] bg-clip-text text-transparent flex justify-end">02</span>
+                    </div>
+                    <div class="pt-[60px] pb-[30px]  px-[40px] card-des group" data-aos="fade-up"
+                        <figure class="mb-5"><img class="transition duration-300 ease-in-out group-hover:scale-[1.1]" src="./assets/images/home/magic-icon.png" alt=""></figure>
+                        <h3 class="mb-7 transition duration-300 ease-in-out group-hover:text-darkRed">Retouching</h3>
+                        <p class="text-xslightWhite mb-10">We don't just take photos — we capture emotions. With years of experience a creative eye, and a passion for storytelling,,</p>
+                        <span class="text-5xl lg:text-8xl font-semibold bg-gradient-to-b from-[#8A0707] to-[#A7A7A7] bg-clip-text text-transparent flex justify-end">03</span>
+                    </div>
+                    <div class="pt-[60px] pb-[30px]  px-[40px] card-des group" data-aos="fade-up"
+                        <figure class="mb-5"><img class="transition duration-300 ease-in-out group-hover:scale-[1.1]" src="./assets/images/home/drone-icon.png" alt=""></figure>
+                        <h3 class="mb-7 transition duration-300 ease-in-out group-hover:text-darkRed">Drone</h3>
+                        <p class="text-xslightWhite mb-10">We don't just take photos — we capture emotions. With years of experience a creative eye, and a passion for storytelling,,</p>
+                        <span class="text-5xl lg:text-8xl font-semibold bg-gradient-to-b from-[#8A0707] to-[#A7A7A7] bg-clip-text text-transparent flex justify-end">04</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- FEATURES -->
+        <section class="common-padding" data-aos="fade">
+            <div class="w-full h-[500px] overflow-hidden">
+                <div class="flex h-full group">
+                    <figure class="relative w-full group-hover:w-0 hover:!w-full group-hover:opacity-0 hover:!opacity-100 transition-all duration-700 ease-in-out overflow-hidden">
+                        <img class="absolute inset-0 w-full h-full object-cover grayscale group-hover:grayscale-0 transition duration-700" src="./assets/images/home/weeding-pic.png" alt="">
+                        <p class="text-[24px] text-white font-extrabold tracking-[1.2px] absolute bottom-[30px] left-1/2 -translate-x-1/2 whitespace-nowrap">Wedding Photography</p>
+                    </figure>
+                    <figure class="relative w-full  group-hover:w-0 hover:!w-full group-hover:opacity-0 hover:!opacity-100 transition-all duration-700 ease-in-out overflow-hidden">
+                        <img class="absolute inset-0 w-full h-full object-cover grayscale group-hover:grayscale-0 transition duration-700" src="./assets/images/home/art-pic.png" alt="">
+                        <p class="text-[24px] text-white font-extrabold tracking-[1.2px] absolute bottom-[30px] left-1/2 -translate-x-1/2 whitespace-nowrap">Art Photography</p>
+                    </figure>
+                    <figure class="relative w-full  group-hover:w-0 hover:!w-full group-hover:opacity-0 hover:!opacity-100 transition-all duration-700 ease-in-out overflow-hidden">
+                        <img class="absolute inset-0 w-full h-full object-cover grayscale group-hover:grayscale-0 transition duration-700" src="./assets/images/home/travel-pic.png" alt="">
+                        <p class="text-[24px] text-white font-extrabold tracking-[1.2px] absolute bottom-[30px] left-1/2 -translate-x-1/2 whitespace-nowrap">Travel Photography</p>
+                    </figure>
+                    <figure class="relative w-full group-hover:w-0 hover:!w-full group-hover:opacity-0 hover:!opacity-100 transition-all duration-700 ease-in-out overflow-hidden">
+                        <img class="absolute inset-0 w-full h-full object-cover grayscale group-hover:grayscale-0 transition duration-700" src="./assets/images/home/fashion-pic.png" alt="">
+                        <p class="text-[24px] text-white font-extrabold tracking-[1.2px] absolute bottom-[30px] left-1/2 -translate-x-1/2 whitespace-nowrap">Fashion Photography</p>
+                    </figure>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- PRICE -->
+        <section class="common-padding">
+            <div class="container">
+                <div class="text-center" data-aos="fade">
+                    <h4>Choose the package that fits your story</h4>
+                    <h2>Price plan</h2>
+                </div>
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-10">
+                    <div class="relative pt-[63px] pb-[10px] px-[40px] card-des border-none group/card" data-aos="flip-left">
+                        <!-- FAKE CUT -->
+                        <div class="hidden absolute top-0 right-0 w-[100px] h-[100px] bg-lightBlack rounded-bl-[30px] transition-all duration-700 ease-in-out z-1 group-hover/card:block"></div>
+                        <!-- PRICE CIRCLE -->
+                        <div class="hidden absolute top-[10px] right-[10px] w-[80px] h-[80px] rounded-full bg-white  items-center justify-center z-2 transition-all duration-700 ease-in-out group-hover/card:flex">
+                            <span class="font-bold text-darkRed text-[24px]">$600</span>
+                        </div>
+                        <p class="uppercase text-[16px] font-bold tracking-wider mb-3">Get a quote</p>
+                        <h3 class="uppercase mb-10">Wedding Package</h3>
+                        <ul class="list-disc flex flex-col gap-4 pl-10 text-[20px] mb-6">
+                            <li>Full-day coverage</li>
+                            <li>100+ edited photos</li>
+                            <li>Premium album</li>
+                            <li>Pre-wedding shoot</li>
+                            <li>2 photographers</li>
+                            <li>Online gallery</li>
+                        </ul>
+                        <!-- Button -->
+                        <div class="inline-flex items-center justify-center group cursor-pointer">
+                            <div class="w-[56px] h-[56px] sm:w-[64px] sm:h-[64px] md:w-[72px] md:h-[72px] lg:w-[80px] lg:h-[80px] bg-darkRed    rounded-full  group-hover:translate-x-[130px] transition duration-1000" ></div>
+                            <span class="font-extrabold z-10 text-white -translate-x-[30px] group-hover:-translate-x-[40px] transition  duration-1000">GET IN TOUCH</span>
+                        </div>
+                        <span class="flex pt-[30px] text-[60px] font-extrabold whitespace-nowrap uppercase items-center justify-center text-darkRed opacity-60 transition-all duration-300 ease-linear group-hover/card:text-red-300">Wedding</span>
+                    </div>
+                    <div class="relative pt-[63px] pb-[10px] px-[40px] card-des border-none" data-aos="flip-right">
+                        <!-- FAKE CUT -->
+                        <div class="absolute top-0 right-0 w-[100px] h-[100px] bg-lightBlack rounded-bl-[30px] z-1"></div>
+                        <!-- PRICE CIRCLE -->
+                        <div class="absolute top-[10px] right-[10px] w-[80px] h-[80px] rounded-full bg-white flex items-center justify-center  z-2">
+                            <span class="font-bold text-darkRed text-[24px]">$700</span>
+                        </div>
+                        <p class="uppercase text-[16px] font-bold tracking-wider mb-3">Get a quote</p>
+                        <h3 class="uppercase mb-10">Drone Add-on</h3>
+                        <ul class="list-disc flex flex-col gap-4 pl-10 text-[20px] mb-6">
+                            <li>Full-day coverage</li>
+                            <li>100+ edited photos</li>
+                            <li>Premium album</li>
+                            <li>Pre-wedding shoot</li>
+                            <li>2 photographers</li>
+                            <li>Online gallery</li>
+                        </ul>
+                        <!-- Button -->
+                        <div class="inline-flex items-center justify-center group cursor-pointer">
+                            <div class="w-[56px] h-[56px] sm:w-[64px] sm:h-[64px] md:w-[72px] md:h-[72px] lg:w-[80px] lg:h-[80px] bg-darkRed    rounded-full  group-hover:translate-x-[130px] transition duration-1000" ></div>
+                            <span class="font-extrabold z-10 text-white -translate-x-[30px] group-hover:-translate-x-[40px] transition  duration-1000">GET IN TOUCH</span>
+                        </div>
+                        <span class="flex pt-[30px] text-[60px] font-extrabold whitespace-nowrap uppercase items-center justify-center  opacity-60 text-red-300">Drone</span>
+                    </div>
+                    <div class="relative pt-[63px] pb-[10px] px-[40px] card-des border-none group/card" data-aos="flip-left">
+                        <!-- FAKE CUT -->
+                        <div class="hidden absolute top-0 right-0 w-[100px] h-[100px] bg-lightBlack rounded-bl-[30px] transition-all duration-700 ease-in-out z-1 group-hover/card:block"></div>
+                        <!-- PRICE CIRCLE -->
+                        <div class="hidden absolute top-[10px] right-[10px] w-[80px] h-[80px] rounded-full bg-white  items-center justify-center z-2 transition-all duration-700 ease-in-out group-hover/card:flex">
+                            <span class="font-bold text-darkRed text-[24px]">$900</span>
+                        </div>
+                        <p class="uppercase text-[16px] font-bold tracking-wider mb-3">Get a quote</p>
+                        <h3 class="uppercase mb-10">Travel Session</h3>
+                        <ul class="list-disc flex flex-col gap-4 pl-10 text-[20px] mb-6">
+                            <li>Full-day coverage</li>
+                            <li>100+ edited photos</li>
+                            <li>Premium album</li>
+                            <li>Pre-wedding shoot</li>
+                            <li>2 photographers</li>
+                            <li>Online gallery</li>
+                        </ul>
+                        <!-- Button -->
+                        <div class="inline-flex items-center justify-center group cursor-pointer">
+                            <div class="w-[56px] h-[56px] sm:w-[64px] sm:h-[64px] md:w-[72px] md:h-[72px] lg:w-[80px] lg:h-[80px] bg-darkRed    rounded-full  group-hover:translate-x-[130px] transition duration-1000" ></div>
+                            <span class="font-extrabold z-10 text-white -translate-x-[30px] group-hover:-translate-x-[40px] transition  duration-1000">GET IN TOUCH</span>
+                        </div>
+                        <span class= "flex pt-[30px] text-[60px] font-extrabold whitespace-nowrap uppercase items-center justify-center text-darkRed opacity-60 transition-all duration-300 ease-linear group-hover/card:text-red-300">Travel</span>
+                    </div>
+                    
+                </div>
+            </div>
+        </section>
+
+        <!-- PROCESS -->
+        <section class="common-padding">
+            <div class="container">
+                <div class="text-center" data-aos="fade">
+                    <h4>Your Session, Step by Step</h4>
+                    <h2>Process</h2>
+                </div>
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-10 ">
+                    <div class="relative py-[60px] px-[30px] md:py-[100px] md:px-[60px] card-des group" data-aos="fade-up">
+                        <div class="hidden sm:flex absolute top-1/2 right-[-55px] translate-y-[-50%] w-[70px] h-[70px] bg-lightBlack rounded-full z-10"></div>
+                        <div class="hidden sm:flex absolute top-1/2 right-[-40px] translate-y-[-50%] w-[40px] h-[40px] card-des rounded-full text-white  items-center justify-center z-20"><i class="ri-arrow-right-long-line"></i></div>
+                        <span class="inline-block text-5xl lg:text-8xl font-semibold bg-gradient-to-b from-[#8A0707] to-[#A7A7A7] bg-clip-text text-transparent mb-10">01</span>
+                        <h3 class="mb-6 transition duration-300 ease-in-out group-hover:text-darkRed">Consult & Plan</h3>
+                        <p>We start by understanding your vision and goals, ensuring every detail is aligned with your expectations for a seamless shoot.</p>
+                    </div>
+                    <div class="relative py-[60px] px-[30px] md:py-[100px] md:px-[60px] card-des group" data-aos="fade-up">
+                        <div class="hidden lg:flex absolute top-1/2 right-[-55px] translate-y-[-50%] w-[70px] h-[70px] bg-lightBlack rounded-full z-10"></div>
+                        <div class="hidden lg:flex absolute top-1/2 right-[-40px] translate-y-[-50%] w-[40px] h-[40px] card-des rounded-full text-white  items-center justify-center z-20"><i class="ri-arrow-right-long-line"></i></div>
+                        <span class="inline-block text-5xl lg:text-8xl font-semibold bg-gradient-to-b from-[#8A0707] to-[#A7A7A7] bg-clip-text text-transparent mb-10">02</span>
+                        <h3 class="mb-6 transition duration-300 ease-in-out group-hover:text-darkRed">Shoot Day</h3>
+                        <p>We start by understanding your vision and goals, ensuring every detail is aligned with your expectations for a seamless shoot.</p>
+                    </div>
+                    <div class="py-[60px] px-[30px] md:py-[100px] md:px-[60px] card-des group" data-aos="fade-up">
+                        <span class="inline-block text-5xl lg:text-8xl font-semibold bg-gradient-to-b from-[#8A0707] to-[#A7A7A7] bg-clip-text text-transparent mb-10">03</span>
+                        <h3 class="mb-6 transition duration-300 ease-in-out group-hover:text-darkRed">Edit & Delivery</h3>
+                        <p>We start by understanding your vision and goals, ensuring every detail is aligned with your expectations for a seamless shoot.</p>
+                    </div>
+                </div>
+                
+            </div>
+        </section>
+
+        <!-- TESTIMONIAL -->
+        <section class="bg-[url('../assets/images/home/testimonal-bg.png')] bg-cover bg-center bg-no-repeat common-padding" data-aos="fade">
+            <div class="container ">
+                <div class="flex flex-col gap-5 lg:gap-0 lg:flex-row items-center justify-between">
+                    <div class="text-center lg:text-start">
+                        <p class=" mb-6 text-2xl lg:text-[40px] text-white uppercase font-extrabold tracking-[4px]">Let's capture the perfect shots together.</p>
+                        <!-- Button -->
+                        <div class="inline-flex items-center justify-center group cursor-pointer">
+                            <div class="w-[56px] h-[56px] sm:w-[64px] sm:h-[64px] md:w-[72px] md:h-[72px] lg:w-[80px] lg:h-[80px] bg-darkRed rounded-full  group-hover:translate-x-[160px] transition duration-1000" ></div>
+                            <span class="font-extrabold z-10 text-white -translate-x-[30px] group-hover:-translate-x-[50px] transition duration-1000">Hello@FOCALÉ.com</span>
+                        </div>
+                    </div>
+                    <div class="max-w-[751px] w-full">
+                        <div class="bg-lightBlack rounded-2xl py-[50px] px-[30px] md:py-[100px] md:px-[80px]">
+                            <p class="text-white text-2xl md:text-4xl mb-6">What Are Clients Saying?</p>
+                            <p class="mb-4">We don't just take photos — we capture emotions. With years of experience a creative eye, and a passion for storytelling,,We don't just take photos — we capture emotions. With years of experience a creative eye, and a passion for storytelling,,</p>
+                            <div class="flex flex-col sm:flex-row  sm:justify-between sm:items-center" >
+                                <div class="flex gap-6 items-center">
+                                    <img src="./assets/images/home/client.png" alt="">
+                                    <div class="flex flex-col gap-3">
+                                        <h3>Rimi Johnson</h3>
+                                        <p>Customer</p>
+                                    </div>
+                                </div>
+                                <figure class="self-end sm:self-center"><img src="./assets/images/home/semicolon-icon.png" alt=""></figure>
+                            </div>
+                            
+
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- DETAILS -->
+        <section class="pt-[60px] pb-[114px]">
+            <div class="container">
+                <div class="grid grid-cols-1  sm:grid-cols-2 md:grid-cols-4 gap-y-12 gap-x-6 text-center">
+                    <!-- Item 1 -->
+                    <div class="flex flex-col items-center gap-4" data-aos="fade-up">
+                        <img src="./assets/images/home/det-man-woman.png" alt="" class="w-8 h-8">
+                        <h3 class="text-2xl lg:text-3xl font-extrabold text-white">5K+</h3>
+                        <p class="text-lg text-white tracking-wide font-semibold">Happy Customer</p>
+                    </div>
+
+                    <!-- Item 2 -->
+                    <div class="flex flex-col items-center gap-4" data-aos="fade-up">
+                     <img src="./assets/images/home/det-camera.png" alt="" class="w-8 h-8">
+                        <h3 class="text-2xl lg:text-3xl font-extrabold text-white">30K+</h3>
+                        <p class="text-lg text-white tracking-wide font-semibold">Photos Taken</p>
+                    </div>
+
+                    <!-- Item 3 -->
+                    <div class="flex flex-col items-center gap-4" data-aos="fade-up">
+                        <img src="./assets/images/home/det-trophy.png" alt="" class="w-8 h-8">
+                        <h3 class="text-2xl lg:text-3xl font-extrabold text-white">121</h3>
+                        <p class="text-lg text-white tracking-wide font-semibold">Award Winning</p>
+                    </div>
+
+                    <!-- Item 4 -->
+                    <div class="flex flex-col items-center gap-4" data-aos="fade-up">
+                        <img src="./assets/images/home/det-calender.png" alt="" class="w-8 h-8">
+                        <h3 class="text-2xl lg:text-3xl font-extrabold text-white">8K+</h3>
+                        <p class="text-lg text-white tracking-wide font-semibold">Event Covered</p>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- COMPANY -->
+        <section class="bg-black" data-aos="fade">
+            <div class="grid grid-cols-3 sm:grid-cols-6">
+                <figure class="border border-gray-600 p-8 flex items-center justify-center"><img src="./assets/images/home/Logo-1.png" alt=""></figure>
+                <figure class="border border-gray-600 p-8 flex items-center justify-center"><img src="./assets/images/home/Logo-2.png" alt=""></figure>
+                <figure class="border border-gray-600 p-8 flex items-center justify-center"><img src="./assets/images/home/Logo-3.png" alt=""></figure>
+                <figure class="border border-gray-600 p-8 flex items-center justify-center"><img src="./assets/images/home/Logo-4.png" alt=""></figure>
+                <figure class="border border-gray-600 p-8 flex items-center justify-center"><img src="./assets/images/home/Logo-5.png" alt=""></figure>
+                <figure class="border border-gray-600 p-8 flex items-center justify-center"><img src="./assets/images/home/Logo-6.png" alt=""></figure>
+                <figure class="border border-gray-600 p-8 flex items-center justify-center"><img src="./assets/images/home/Logo-1.png" alt=""></figure>
+                <h3 class="sm:col-span-4 text-center self-end">WE WORK WITH</h3>
+                <figure class="border border-gray-600 p-8 flex items-center justify-center"><img src="./assets/images/home/Logo-6.png" alt=""></figure>
+                <figure class="border border-gray-600 p-8 flex items-center justify-center"><img src="./assets/images/home/Logo-1.png" alt=""></figure>
+                <h3 class="sm:col-span-4 text-center self-start text-darkRed">AMAZING BRANDS</h3>
+                <figure class="border border-gray-600 p-8 flex items-center justify-center"><img src="./assets/images/home/Logo-6.png" alt=""></figure>
+                <figure class="border border-gray-600 p-8 flex items-center justify-center"><img src="./assets/images/home/Logo-7.png" alt=""></figure>
+                <figure class="border border-gray-600 p-8 flex items-center justify-center"><img src="./assets/images/home/Logo-2.png" alt=""></figure>
+                <figure class="border border-gray-600 p-8 flex items-center justify-center"><img src="./assets/images/home/Logo-3.png" alt=""></figure>
+                <figure class="border border-gray-600 p-8 flex items-center justify-center"><img src="./assets/images/home/Logo-4.png" alt=""></figure>
+                <figure class="border border-gray-600 p-8 flex items-center justify-center"><img src="./assets/images/home/Logo-5.png" alt=""></figure>
+                <figure class="border border-gray-600 p-8 flex items-center justify-center"><img src="./assets/images/home/Logo-8.png" alt=""></figure>
+            </div>
+        </section>
+    </main>
+
+   <!-- Footer -->
+    <footer class="bg-black">
+        <div class="border-b border-b-gray-600 common-padding">
+            <div class="container">
+                <div class="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-4  place-items-center gap-y-10">
+                    <div class="lg:self-start"><a href="#"><img src="./assets/images/home/focale-logo.png" alt=""></a></div>
+                    <div class="flex flex-col gap-4 text-center lg:text-start">
+                        <p class="text-white text-2xl font-bold mb-4">Get in touch</p>
+                        <a class="transition duration-300 ease-linear hover:text-darkRed" href="#">Hello@FOCALÉ.com</a>
+                        <a class="transition duration-300 ease-linear hover:text-darkRed" href="#">+1 234-567-8910</a>
+                    </div>
+                    <div class="flex flex-col gap-4 text-center lg:text-start">
+                        <p class="text-white text-2xl font-bold mb-4">Locations</p>
+                        <a class="transition duration-300 ease-linear hover:text-darkRed" href="#">San Francisco — California</a>
+                        <a class="transition duration-300 ease-linear hover:text-darkRed" href="#">Palo Alto — Santa Clara</a>
+                    </div>
+                    <div class="flex gap-2 sm:gap-6 text-3xl lg:self-start">
+                        <a class="w-[40px] h-[40px] sm:w-[60px] sm:h-[60px] rounded-full bg-lightBlack text-white text-[18px] sm:text-2xl flex items-center justify-center transition-all duration-200 ease-linear hover:bg-darkRed" href="#"><i class="ri-instagram-line"></i></a>
+                        <a class="w-[40px] h-[40px] sm:w-[60px] sm:h-[60px] rounded-full bg-lightBlack text-white text-[18px] sm:text-2xl flex items-center justify-center transition-all duration-200 ease-linear hover:bg-darkRed" href="#"><i class="ri-twitter-x-line"></i></a>
+                        <a class="w-[40px] h-[40px] sm:w-[60px] sm:h-[60px] rounded-full bg-lightBlack text-white text-[18px] sm:text-2xl flex items-center justify-center transition-all duration-200 ease-linear hover:bg-darkRed" href="#"><i class="ri-youtube-line"></i></a>
+                        <a class="w-[40px] h-[40px] sm:w-[60px] sm:h-[60px] rounded-full bg-lightBlack text-white text-[18px] sm:text-2xl flex items-center justify-center transition-all duration-200 ease-linear hover:bg-darkRed" href="#"><i class="ri-tiktok-line"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="container py-5 ">
+            <div class="text-center">
+                <p>© 2026 <a class="transition duration-300 ease-linear hover:text-darkRed" href="#">FOCALÉ</a>. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+    <!-- AOS JS CDN -->
+    <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+    <!-- AOS JS FILE -->
+    <script src="./js/aos.js"></script>
+    <!-- JS FILE -->
+    <script src="./js/main.js"></script>
+</body>
+</html>

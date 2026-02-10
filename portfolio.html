@@ -1,0 +1,184 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>FOCALE PORTFOLIO PAGE</title>
+    <!-- Remix Icon CDN -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/remixicon/4.6.0/remixicon.css"
+      integrity="sha512-kJlvECunwXftkPwyvHbclArO8wszgBGisiLeuDFwNM8ws+wKIw0sv1os3ClWZOcrEB2eRXULYUsm8OVRGJKwGA=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+
+    <!-- AOS CDN -->
+    <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+
+    <!-- FANCYBOX CSS CDN -->
+     <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/@fancyapps/ui@6.1/dist/fancybox/fancybox.css"
+    />
+
+    <!-- CSS FILE -->
+    <link rel="stylesheet" href="./css/output.css" />
+  </head>
+  <body class="bg-lightBlack text-lightWhite font-primary overflow-x-hidden">
+    <!-- NAVBAR -->
+    <header>
+        <nav class="bg-black py-1">
+            <div class="container">
+                <div id="nav-bar" class="flex items-center justify-between">
+                    <div id="nav-logo">
+                        <a href="./index.html"><img class="h-14 w-auto md:h-[89px]" src="./assets/images/home/focale-logo.png" alt="focale-logo"></a>
+                    </div>
+                    <div id="nav-items" class="hidden lg:flex gap-8">
+                        <a class="text-white font-bold uppercase leading-[1.7] tracking-[0.02em] transition duration-150 ease-linear hover:text-red-400" href="./index.html">home</a>
+                        <a class="text-white font-bold uppercase leading-[1.7] tracking-[0.02em] transition duration-150 ease-linear hover:text-red-400" href="./about.html">about</a>
+                        <a class="text-white font-bold uppercase leading-[1.7] tracking-[0.02em]  transition duration-150 ease-linear hover:text-red-400" href="./services.html">services</a>
+                        <a class="text-darkRed font-bold uppercase leading-[1.7] tracking-[0.02em] " href="#">portfolio</a>
+                        <a class="text-white font-bold uppercase leading-[1.7] tracking-[0.02em] transition duration-150 ease-linear hover:text-red-400" href="./blog.html">blog</a>
+                        <a class="text-white font-bold uppercase leading-[1.7] tracking-[0.02em] transition duration-150 ease-linear hover:text-red-400" href="./contact.html">contact</a>
+                    </div>
+                    <div id="hamburger" class="lg:hidden">
+                        <button class="text-white text-2xl" onclick="menu()"><i class="ri-menu-line"></i></button>
+                    </div>
+                </div>
+            </div>
+            <div id="nav-dialog" class="fixed z-40 hidden inset-0 bg-lightBlack">
+                <div class="container">
+                    <div class="flex justify-end py-3">
+                        <button class="text-2xl text-white lg:hidden"  onclick="menu()"><i class="ri-close-large-line"></i></button>
+                    </div>
+                    <div id="nav-items" class="flex flex-col gap-8 pt-5">
+                        <a class="text-white font-bold uppercase leading-[1.7] tracking-[0.02em]" href="./index.html">home</a>
+                        <a class="text-white font-bold uppercase leading-[1.7] tracking-[0.02em]" href="./about.html">about</a>
+                        <a class="text-white font-bold uppercase leading-[1.7] tracking-[0.02em]" href="./services.html">services</a>
+                        <a class="text-white font-bold uppercase leading-[1.7] tracking-[0.02em]" href="#">portfolio</a>
+                        <a class="text-white font-bold uppercase leading-[1.7] tracking-[0.02em]" href="./blog.html">blog</a>
+                        <a class="text-white font-bold uppercase leading-[1.7] tracking-[0.02em]" href="./contact.html">contact</a>
+                    </div>
+                    </div>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- MAIN -->
+    <main>
+      <!-- PHOTOS -->
+      <section class="common-padding">
+        <div class="container">
+          <div class="text-center" data-aos="fade">
+            <h4>Time stands still in every shot</h4>
+            <h2>Portfolio</h2>
+          </div>
+          <div class="columns-1 sm:columns-2 lg:columns-3 gap-x-5 lg:gap-x-10 space-y-5 lg:space-y-10">
+            <figure class="overflow-hidden rounded-3xl" ><img class="w-full hover:scale-110 transition ease-in-out duration-300 mx-auto" src="./assets/images/portfolio/portfolio-1.png" alt="" data-aos="fade-up"></figure>
+            <figure class="overflow-hidden rounded-3xl" ><img class="w-full hover:scale-110 transition ease-in-out duration-300 mx-auto" src="./assets/images/portfolio/portfolio-2.png" alt="" data-aos="fade-up"></figure>
+            <figure class="overflow-hidden rounded-3xl" ><img class="w-full hover:scale-110 transition ease-in-out duration-300 mx-auto" src="./assets/images/portfolio/portfolio-3.png" alt="" data-aos="fade-up"></figure>
+            <figure class="overflow-hidden rounded-3xl" ><img class="w-full hover:scale-110 transition ease-in-out duration-300 mx-auto" src="./assets/images/portfolio/portfolio-4.png" alt="" data-aos="fade-up"></figure>
+            <figure class="overflow-hidden rounded-3xl" ><img class="w-full hover:scale-110 transition ease-in-out duration-300 mx-auto" src="./assets/images/portfolio/portfolio-5.png" alt="" data-aos="fade-up"></figure>
+            <figure class="overflow-hidden rounded-3xl" ><img class="w-full hover:scale-110 transition ease-in-out duration-300 mx-auto" src="./assets/images/portfolio/portfolio-6.png" alt="" data-aos="fade-up"></figure>
+            <figure class="overflow-hidden rounded-3xl" ><img class="w-full hover:scale-110 transition ease-in-out duration-300 mx-auto" src="./assets/images/portfolio/portfolio-7.png" alt="" data-aos="fade-up"></figure>
+            <figure class="overflow-hidden rounded-3xl" ><img class="w-full hover:scale-110 transition ease-in-out duration-300 mx-auto" src="./assets/images/portfolio/portfolio-8.png" alt="" data-aos="fade-up"></figure>
+            <figure class="overflow-hidden rounded-3xl" ><img class="w-full hover:scale-110 transition ease-in-out duration-300 mx-auto" src="./assets/images/portfolio/portfolio-9.png" alt="" data-aos="fade-up"></figure>
+          </div>
+        </div>
+      </section>
+
+      <!-- VIDEOS -->
+      <section class="common-padding">
+        <div class="container">
+          <div class="text-center" data-aos="fade">
+            <h4>Time stands still in every shot</h4>
+            <h2>VIDEO Portfolio</h2>
+          </div>
+           <div class="grid grid-cols-1 md:grid-cols-2 md:gap-x-5 lg:gap-x-10 gap-y-5 mb-10">
+            <div class="relative" data-aos="fade-up">
+            
+              <img src="./assets/images/portfolio/portfolio-10.png" alt="">
+              
+              <div class="absolute bottom-[30px] left-[30px] w-[40px] h-[40px] md:w-[60px] md:h-[60px] rounded-full bg-[#d5d5d5e2] flex items-center justify-center">
+                <a href="https://youtu.be/ZjKqKnTgeIA?si=wiZxIJJWGA9P0c9A" data-fancybox data-aspect-ratio="2 / 1" class="text-lg md:text-2xl text-[#848484] transition duration-150 ease-linear hover:text-darkRed cursor-pointer"><i class="ri-play-large-fill"></i></a>
+              </div>
+            </div>
+            <div class="relative" data-aos="fade-up">
+              <img src="./assets/images/portfolio/portfolio-11.png" alt="">
+              <div class="absolute bottom-[30px] left-[30px] w-[40px] h-[40px] md:w-[60px] md:h-[60px] rounded-full bg-[#d5d5d5e2] flex items-center justify-center">
+                <a href="https://youtu.be/RnemRvawgo8?si=Fk7l_wchah_dbg6k" data-fancybox data-aspect-ratio="2 / 1" class="text-lg md:text-2xl text-[#848484] transition duration-150 ease-linear hover:text-darkRed cursor-pointer"><i class="ri-play-large-fill"></i></a>
+              </div>
+            </div>
+          </div>
+          <div class="grid grid-cols-1 md:grid-cols-3 md:gap-x-5 lg:gap-x-10 gap-y-5">
+            <div class="relative" data-aos="fade-up">
+              <img class="w-full" src="./assets/images/portfolio/portfolio-12.png" alt="">
+              <div class="absolute bottom-[30px] left-[30px] w-[40px] h-[40px] md:w-[60px] md:h-[60px] rounded-full bg-[#d5d5d5e2] flex items-center justify-center">
+                <a href="https://youtu.be/EMVPpPE_Bx4?si=0iLRypWKBESF8Esz" data-fancybox data-aspect-ratio="2 / 1" class="text-lg md:text-2xl text-[#848484] transition duration-150 ease-linear hover:text-darkRed cursor-pointer"><i class="ri-play-large-fill"></i></a>
+              </div>
+            </div>
+            <div class="relative" data-aos="fade-up">
+              <img class="w-full" src="./assets/images/portfolio/portfolio-13.png" alt="">
+              <div class="absolute bottom-[30px] left-[30px] w-[40px] h-[40px] md:w-[60px] md:h-[60px] rounded-full bg-[#d5d5d5e2] flex items-center justify-center">
+                <a href="https://youtu.be/5HPPywo7ukA?si=f_u9nJ2VkILrV_sD" data-fancybox data-aspect-ratio="2 / 1" class="text-lg md:text-2xl text-[#848484] transition duration-150 ease-linear hover:text-darkRed cursor-pointer"><i class="ri-play-large-fill"></i></a>
+              </div>
+            </div>
+            <div class="relative" data-aos="fade-up">
+              <img class="w-full" src="./assets/images/portfolio/portfolio-14.png" alt="">
+              <div class="absolute bottom-[30px] left-[30px] w-[40px] h-[40px] md:w-[60px] md:h-[60px] rounded-full bg-[#d5d5d5e2] flex items-center justify-center">
+                <a href="https://youtu.be/pb-j3svRQLI?si=bWSg3DSKkK8DM5Rj" data-fancybox data-aspect-ratio="2 / 1" class="text-lg md:text-2xl text-[#848484] transition duration-150 ease-linear hover:text-darkRed cursor-pointer"><i class="ri-play-large-fill"></i></a>
+              </div>
+            </div>
+          </div>
+         
+          
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-black">
+        <div class="border-b border-b-gray-600 common-padding">
+            <div class="container">
+                <div class="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-4  place-items-center gap-y-10">
+                    <div class="lg:self-start"><a href="#"><img src="./assets/images/home/focale-logo.png" alt=""></a></div>
+                    <div class="flex flex-col gap-4 text-center lg:text-start">
+                        <p class="text-white text-2xl font-bold mb-4">Get in touch</p>
+                        <a class="transition duration-300 ease-linear hover:text-darkRed" href="#">Hello@FOCALÉ.com</a>
+                        <a class="transition duration-300 ease-linear hover:text-darkRed" href="#">+1 234-567-8910</a>
+                    </div>
+                    <div class="flex flex-col gap-4 text-center lg:text-start">
+                        <p class="text-white text-2xl font-bold mb-4">Locations</p>
+                        <a class="transition duration-300 ease-linear hover:text-darkRed" href="#">San Francisco — California</a>
+                        <a class="transition duration-300 ease-linear hover:text-darkRed" href="#">Palo Alto — Santa Clara</a>
+                    </div>
+                    <div class="flex gap-2 sm:gap-6 text-3xl lg:self-start">
+                        <a class="w-[40px] h-[40px] sm:w-[60px] sm:h-[60px] rounded-full bg-lightBlack text-white text-[18px] sm:text-2xl flex items-center justify-center transition-all duration-200 ease-linear hover:bg-darkRed" href="#"><i class="ri-instagram-line"></i></a>
+                        <a class="w-[40px] h-[40px] sm:w-[60px] sm:h-[60px] rounded-full bg-lightBlack text-white text-[18px] sm:text-2xl flex items-center justify-center transition-all duration-200 ease-linear hover:bg-darkRed" href="#"><i class="ri-twitter-x-line"></i></a>
+                        <a class="w-[40px] h-[40px] sm:w-[60px] sm:h-[60px] rounded-full bg-lightBlack text-white text-[18px] sm:text-2xl flex items-center justify-center transition-all duration-200 ease-linear hover:bg-darkRed" href="#"><i class="ri-youtube-line"></i></a>
+                        <a class="w-[40px] h-[40px] sm:w-[60px] sm:h-[60px] rounded-full bg-lightBlack text-white text-[18px] sm:text-2xl flex items-center justify-center transition-all duration-200 ease-linear hover:bg-darkRed" href="#"><i class="ri-tiktok-line"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="container py-5 ">
+            <div class="text-center">
+                <p>© 2026 <a class="transition duration-300 ease-linear hover:text-darkRed" href="#">FOCALÉ</a>. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- AOS JS CDN -->
+    <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+    <!-- AOS JS FILE -->
+    <script src="./js/aos.js"></script>
+    <!-- FANCYBOX JS CDN -->
+    <script src="https://cdn.jsdelivr.net/npm/@fancyapps/ui@6.1/dist/fancybox/fancybox.umd.js"></script>
+    <!-- FANCYBOX JS FILE -->
+    <script src="./js/fancybox.js"></script>
+    <!-- MAIN JS FILE -->
+    <script src="./js/main.js"></script>
+  </body>
+</html>

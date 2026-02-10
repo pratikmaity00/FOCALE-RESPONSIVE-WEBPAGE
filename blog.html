@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FOCALE BLOG PAGE</title>
+    <!-- Remix Icon CDN -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/remixicon/4.6.0/remixicon.css" integrity="sha512-kJlvECunwXftkPwyvHbclArO8wszgBGisiLeuDFwNM8ws+wKIw0sv1os3ClWZOcrEB2eRXULYUsm8OVRGJKwGA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+    <!-- AOS CDN -->
+    <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+
+    <!-- CSS FILE -->
+    <link rel="stylesheet" href="./css/output.css">
+</head>
+<body class="bg-lightBlack text-lightWhite font-primary overflow-x-hidden">
+    <!-- NAVBAR -->
+    <header>
+        <nav class="bg-black py-1">
+            <div class="container">
+                <div id="nav-bar" class="flex items-center justify-between">
+                    <div id="nav-logo">
+                        <a href="./index.html"><img class="h-14 w-auto md:h-[89px]" src="./assets/images/home/focale-logo.png" alt="focale-logo"></a>
+                    </div>
+                    <div id="nav-items" class="hidden lg:flex gap-8">
+                        <a class="text-white font-bold uppercase leading-[1.7] tracking-[0.02em] transition duration-150 ease-linear hover:text-red-400" href="./index.html">home</a>
+                        <a class="text-white font-bold uppercase leading-[1.7] tracking-[0.02em] transition duration-150 ease-linear hover:text-red-400" href="./about.html">about</a>
+                        <a class="text-white font-bold uppercase leading-[1.7] tracking-[0.02em]  transition duration-150 ease-linear hover:text-red-400" href="./services.html">services</a>
+                        <a class="text-white font-bold uppercase leading-[1.7] tracking-[0.02em] transition duration-150 ease-linear hover:text-red-400" href="./portfolio.html">portfolio</a>
+                        <a class="text-darkRed font-bold uppercase leading-[1.7] tracking-[0.02em]" href="./portfolio.html">blog</a>
+                        <a class="text-white font-bold uppercase leading-[1.7] tracking-[0.02em] transition duration-150 ease-linear hover:text-red-400" href="./contact.html">contact</a>
+                    </div>
+                    <div id="hamburger" class="lg:hidden">
+                        <button class="text-white text-2xl" onclick="menu()"><i class="ri-menu-line"></i></button>
+                    </div>
+                </div>
+            </div>
+            <div id="nav-dialog" class="fixed z-40 hidden inset-0 bg-lightBlack">
+                <div class="container">
+                    <div class="flex justify-end py-3">
+                        <button class="text-2xl text-white lg:hidden"  onclick="menu()"><i class="ri-close-large-line"></i></button>
+                    </div>
+                    <div id="nav-items" class="flex flex-col gap-8 pt-5">
+                        <a class="text-white font-bold uppercase leading-[1.7] tracking-[0.02em]" href="./index.html">home</a>
+                        <a class="text-white font-bold uppercase leading-[1.7] tracking-[0.02em]" href="./about.html">about</a>
+                        <a class="text-white font-bold uppercase leading-[1.7] tracking-[0.02em]" href="./services.html">services</a>
+                        <a class="text-white font-bold uppercase leading-[1.7] tracking-[0.02em]" href="./portfolio.html">portfolio</a>
+                        <a class="text-white font-bold uppercase leading-[1.7] tracking-[0.02em]" href="#">blog</a>
+                        <a class="text-white font-bold uppercase leading-[1.7] tracking-[0.02em]" href="./contact.html">contact</a>
+                    </div>
+                    </div>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- MAIN -->
+    <main>
+        <!-- BLOG -->
+        <section class="common-padding">
+            <div class="container">
+                <div class="text-center md:text-start" data-aos="fade">
+                    <h4>Recent Articles</h4>
+                    <h2>blogs</h2>
+                </div>
+                <div class="grid grid-cols-1 lg:grid-cols-2 gap-x-8 gap-y-8">
+                    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-1 gap-x-10 gap-y-10">
+                        <div id="images-card" data-aos="fade-up">
+                            <div class="relative">
+                                <img  src="./assets/images/blog/blog-buterfly.png" alt="">
+                                <div class="absolute top-[30px] left-[30px] w-[60px] h-[60px] rounded-lg bg-[#646464] opacity-85 flex items-center justify-center">
+                                    <div class="flex flex-col  text-white text-center font-semibold">
+                                        <span>DEC</span>
+                                        <span>18</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="flex flex-col gap-3 pt-5">
+                                <p class="uppercase tracking-[3px]"><span class="text-white">BLOG</span> - Art</p>
+                                <h3 class="text-[18px] sm:text-3xl">Through the Creative Lense</h3>
+                                <p class="text-xslightWhite">Photography potenti fringilla pretium ipsum non blandit. Vivamus eget nisi non mi iaculis iaculis imserie quiseros sevin elentesque habitant morbi tristique senectus et netus et malesuada fames actur fermen.Photography potenti fringilla pretium ipsum non blandit...<span class="text-white">Read More</span></p>
+                            </div>
+                        </div>
+                        <div id="images-card" data-aos="fade-up">
+                            <div class="relative">
+                                <img src="./assets/images/blog/blog-weed.png" alt="">
+                                <div class="absolute top-[30px] left-[30px] w-[60px] h-[60px] rounded-lg bg-[#646464] opacity-85 flex items-center justify-center">
+                                    <div class="flex flex-col  text-white text-center font-semibold">
+                                        <span>DEC</span>
+                                        <span>18</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="flex flex-col gap-3 pt-5">
+                                <p class="uppercase tracking-[3px]"><span class="text-white">BLOG</span> - Art</p>
+                                <h3 class="text-[18px] sm:text-3xl">Through the Creative Lense</h3>
+                                <p class="text-xslightWhite">Photography potenti fringilla pretium ipsum non blandit. Vivamus eget nisi non mi iaculis iaculis imserie quiseros sevin elentesque habitant morbi tristique senectus et netus et malesuada fames actur fermen.Photography potenti fringilla pretium ipsum non blandit...<span class="text-white">Read More</span></p>
+                            </div>
+                        </div>
+                        <div id="images-card" data-aos="fade-up">
+                            <div class="relative">
+                                <img src="./assets/images/blog/blog-bird.png" alt="">
+                                <div class="absolute top-[30px] left-[30px] w-[60px] h-[60px] rounded-lg bg-[#646464] opacity-85 flex items-center justify-center">
+                                    <div class="flex flex-col  text-white text-center font-semibold">
+                                        <span>DEC</span>
+                                        <span>18</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="flex flex-col gap-3 pt-5">
+                                <p class="uppercase tracking-[3px]"><span class="text-white">BLOG</span> - Art</p>
+                                <h3 class="text-[18px] sm:text-3xl">Through the Creative Lense</h3>
+                                <p class="text-xslightWhite">Photography potenti fringilla pretium ipsum non blandit. Vivamus eget nisi non mi iaculis iaculis imserie quiseros sevin elentesque habitant morbi tristique senectus et netus et malesuada fames actur fermen.Photography potenti fringilla pretium ipsum non blandit...<span class="text-white">Read More</span></p>
+                            </div>
+                        </div>
+                        <div id="images-card" data-aos="fade-up">
+                            <div class="relative">
+                                <img src="./assets/images/blog/blog-girl.png" alt="">
+                                <div class="absolute top-[30px] left-[30px] w-[60px] h-[60px] rounded-lg bg-[#646464] opacity-85 flex items-center justify-center">
+                                    <div class="flex flex-col  text-white text-center font-semibold">
+                                        <span>DEC</span>
+                                        <span>18</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="flex flex-col gap-3 pt-5">
+                                <p class="uppercase tracking-[3px]"><span class="text-white">BLOG</span> - Art</p>
+                                <h3 class="text-[18px] sm:text-3xl">Through the Creative Lense</h3>
+                                <p class="text-xslightWhite">Photography potenti fringilla pretium ipsum non blandit. Vivamus eget nisi non mi iaculis iaculis imserie quiseros sevin elentesque habitant morbi tristique senectus et netus et malesuada fames actur fermen.Photography potenti fringilla pretium ipsum non blandit...<span class="text-white">Read More</span></p>
+                            </div>
+                        </div>
+                        <div id="images-card" data-aos="fade-up">
+                            <div class="relative">
+                                <img src="./assets/images/blog/blog-fight.png" alt="">
+                                <div class="absolute top-[30px] left-[30px] w-[60px] h-[60px] rounded-lg bg-[#646464] opacity-85 flex items-center justify-center">
+                                    <div class="flex flex-col  text-white text-center font-semibold">
+                                        <span>DEC</span>
+                                        <span>18</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="flex flex-col gap-3 pt-5">
+                                <p class="uppercase tracking-[3px]"><span class="text-white">BLOG</span> - Art</p>
+                                <h3 class="text-[18px] sm:text-3xl">Through the Creative Lense</h3>
+                                <p class="text-xslightWhite">Photography potenti fringilla pretium ipsum non blandit. Vivamus eget nisi non mi iaculis iaculis imserie quiseros sevin elentesque habitant morbi tristique senectus et netus et malesuada fames actur fermen.Photography potenti fringilla pretium ipsum non blandit...<span class="text-white">Read More</span></p>
+                            </div>
+                        </div>  
+                    </div>
+                    <div class="max-w-[621px] w-full mx-auto lg:mx-0 lg:ms-auto flex flex-col gap-10">
+                        <div class="bg-xslightBlack rounded-lg p-3" data-aos="fade-up">
+                            <form class="relative">
+                                <input class="bg-[#1e1e1e] p-3 rounded-lg w-full" type="text" placeholder="Type Here">
+                                <span class="absolute right-[10px] top-[50%] translate-[-50%] text-xslightWhite"><i class="ri-search-line"></i></span>
+                            </form>
+                        </div>
+                        <div class="bg-xslightBlack rounded-lg p-10" data-aos="fade-up">
+                            <h3 class="border-b border-gray-500 pb-3 mb-10">Recent Posts</h3>
+                            <div class="flex flex-col gap-y-6">
+                                <div class="flex gap-5">
+                                    <figure><img src="./assets/images/blog/blog-small-buterfly.png" alt=""></figure>
+                                    <div class="flex flex-col gap-2">
+                                        <p class="uppercase tracking-[3px]"><span class="text-white">BLOG</span> - Art</p>
+                                        <p>Through the Creative Lenses</p>
+                                    </div>
+                                </div>
+                                <div class="flex gap-5">
+                                    <figure><img src="./assets/images/blog/blog-small-buterfly.png" alt=""></figure>
+                                    <div class="flex flex-col gap-2">
+                                        <p class="uppercase tracking-[3px]"><span class="text-white">BLOG</span> - Art</p>
+                                        <p>Through the Creative Lenses</p>
+                                    </div>
+                                </div>
+                                <div class="flex gap-5">
+                                    <figure><img src="./assets/images/blog/blog-small-buterfly.png" alt=""></figure>
+                                    <div class="flex flex-col gap-2">
+                                        <p class="uppercase tracking-[3px]"><span class="text-white">BLOG</span> - Art</p>
+                                        <p>Through the Creative Lenses</p>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                        </div>
+                        <div class="bg-xslightBlack rounded-lg p-10" data-aos="fade-up">
+                            <h3 class="border-b border-gray-500 pb-3 mb-10">Archives</h3>
+                            <div class="flex flex-col gap-y-6">
+                                <p>December 2026</p>
+                                <p>November 2026</p>
+                                <p>October 2026</p>
+                            </div>
+                        </div>
+                        <div class="bg-xslightBlack rounded-lg p-10" data-aos="fade-up">
+                            <h3 class="border-b border-gray-500 pb-3 mb-10">Category</h3>
+                            <div class="flex flex-col gap-y-6">
+                                <p class="flex gap-3"><i class="ri-arrow-right-s-line"></i> <span>Weeding</span></p>
+                                <p class="flex gap-3"><i class="ri-arrow-right-s-line"></i> <span>Art</span></p>
+                                <p class="flex gap-3"><i class="ri-arrow-right-s-line"></i> <span>Nature</span></p>
+                                <p class="flex gap-3"><i class="ri-arrow-right-s-line"></i> <span>Fashion</span></p>
+                            </div>
+                        </div>
+                        <div class="bg-xslightBlack rounded-lg p-10" data-aos="fade-up">
+                            <h3 class="border-b border-gray-500 pb-3 mb-10">Tags</h3>
+                            <div class="flex flex-wrap gap-5">
+                               <div class="bg-lightBlack px-4 py-3 rounded-lg"><span>#Portraits</span></div>
+                               <div class="bg-lightBlack px-4 py-3 rounded-lg"><span>#Nature</span></div>
+                               <div class="bg-lightBlack px-4 py-3 rounded-lg"><span>#Travel</span></div>
+                               <div class="bg-lightBlack px-4 py-3 rounded-lg"><span>#Art</span></div>
+                               <div class="bg-lightBlack px-4 py-3 rounded-lg"><span>#Photography</span></div>
+                               <div class="bg-lightBlack px-4 py-3 rounded-lg"><span>#Fashion</span></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="flex justify-center pt-16" data-aos="fade">
+                    <div class="flex gap-3">
+                        <div class="w-[50px] h-[50px] rounded-full border border-gray-500 flex items-center justify-center text-2xl cursor-pointer transition-all duration-200 ease-linear hover:text-black hover:bg-white hover:border-b-transparent"><i class="ri-arrow-left-s-line"></i></div>
+                        <div class="w-[50px] h-[50px] rounded-full border border-gray-500 flex items-center justify-center  cursor-pointer transition-all duration-200 ease-linear hover:text-black hover:bg-white hover:border-b-transparent"><span>1</span></div>
+                        <div class="w-[50px] h-[50px] rounded-full bg-white text-black flex items-center justify-center "><span>2</span></div>
+                        <div class="w-[50px] h-[50px] rounded-full border border-gray-500 flex items-center justify-center  cursor-pointer transition-all duration-200 ease-linear hover:text-black hover:bg-white hover:border-b-transparent"><span>3</span></div>
+                        <div class="w-[50px] h-[50px] rounded-full border border-gray-500 flex items-center justify-center text-2xl cursor-pointer transition-all duration-200 ease-linear hover:text-black hover:bg-white hover:border-b-transparent"><i class="ri-arrow-right-s-line"></i></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+    <!-- Footer -->
+    <footer class="bg-black">
+        <div class="border-b border-b-gray-600 common-padding">
+            <div class="container">
+                <div class="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-4  place-items-center gap-y-10">
+                    <div class="lg:self-start"><a href="#"><img src="./assets/images/home/focale-logo.png" alt=""></a></div>
+                    <div class="flex flex-col gap-4 text-center lg:text-start">
+                        <p class="text-white text-2xl font-bold mb-4">Get in touch</p>
+                        <a class="transition duration-300 ease-linear hover:text-darkRed" href="#">Hello@FOCALÉ.com</a>
+                        <a class="transition duration-300 ease-linear hover:text-darkRed" href="#">+1 234-567-8910</a>
+                    </div>
+                    <div class="flex flex-col gap-4 text-center lg:text-start">
+                        <p class="text-white text-2xl font-bold mb-4">Locations</p>
+                        <a class="transition duration-300 ease-linear hover:text-darkRed" href="#">San Francisco — California</a>
+                        <a class="transition duration-300 ease-linear hover:text-darkRed" href="#">Palo Alto — Santa Clara</a>
+                    </div>
+                    <div class="flex gap-2 sm:gap-6 text-3xl lg:self-start">
+                        <a class="w-[40px] h-[40px] sm:w-[60px] sm:h-[60px] rounded-full bg-lightBlack text-white text-[18px] sm:text-2xl flex items-center justify-center transition-all duration-200 ease-linear hover:bg-darkRed" href="#"><i class="ri-instagram-line"></i></a>
+                        <a class="w-[40px] h-[40px] sm:w-[60px] sm:h-[60px] rounded-full bg-lightBlack text-white text-[18px] sm:text-2xl flex items-center justify-center transition-all duration-200 ease-linear hover:bg-darkRed" href="#"><i class="ri-twitter-x-line"></i></a>
+                        <a class="w-[40px] h-[40px] sm:w-[60px] sm:h-[60px] rounded-full bg-lightBlack text-white text-[18px] sm:text-2xl flex items-center justify-center transition-all duration-200 ease-linear hover:bg-darkRed" href="#"><i class="ri-youtube-line"></i></a>
+                        <a class="w-[40px] h-[40px] sm:w-[60px] sm:h-[60px] rounded-full bg-lightBlack text-white text-[18px] sm:text-2xl flex items-center justify-center transition-all duration-200 ease-linear hover:bg-darkRed" href="#"><i class="ri-tiktok-line"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="container py-5 ">
+            <div class="text-center">
+                <p>© 2026 <a class="transition duration-300 ease-linear hover:text-darkRed" href="#">FOCALÉ</a>. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- AOS JS CDN -->
+    <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+    <!-- AOS JS FILE -->
+    <script src="./js/aos.js"></script>
+    <!-- MAIN JS FILE -->
+    <script src="./js/main.js"></script>
+</body>
+</html>
